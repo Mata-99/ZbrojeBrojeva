@@ -10,8 +10,8 @@ public class Main {
             }else {
                 zbrojNeparnihBrojeva += i;
             }
-            System.out.println( "Zbroj parnih brojeva je " + zbrojParnihBrojeva);
-            System.out.println("Zbroj neparanih brojeva je " +  zbrojNeparnihBrojeva);
         }
+        System.out.println( "Zbroj parnih brojeva je " + zbrojParnihBrojeva);
+        System.out.println("Zbroj neparanih brojeva je " +  zbrojNeparnihBrojeva);
     }
 }
